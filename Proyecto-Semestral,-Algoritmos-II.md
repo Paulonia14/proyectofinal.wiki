@@ -92,13 +92,16 @@ para indicar el hospital 1, C10 para indicar el auto 10 y P2 para indicar la per
 
 Una vez cargados los elementos dentro del mapa crear la siguiente funcionalidad a través del comando:
 1. python uber.py -create_trip <persona> <direccion>/<elemento>
+
 a. Devuelve ranking de los 10 autos que puede pagar
 más cercanos a la dirección actual de la persona.
 El precio del viaje estará definido por (costo del
 camino más corto + tarifa del auto)/4. Una persona
 puede pagar un viaje si su monto supera el costo
 del viaje.
+
 b. Devuelve el camino más corto para llegar a destino
+
 c. Panel interactivo para indicar si se acepta o no el
 viaje. En caso de aceptar el viaje indicar el auto
 que realizará el recorrido. Una vez que se acepta
@@ -144,7 +147,7 @@ Para la creación del índice de la biblioteca se utilizará el siguiente comand
 <local_path> representa la dirección local de la carpeta que contiene el documento
 con la información de las esquinas y sus calles. El documento contiene dos líneas, la
 primera son las esquinas y la segunda las calles.
--
+
 E = {e1,e2,.....}
 -
 A = {<e1,e2,c>, <e3,e4,c>, <e2,e1,c>, …….}
